@@ -58,7 +58,7 @@ app actually needs to work.
   account. This permanently removes your profile, friends edges, public
   sessions and challenge history from our servers.
 - **Access or export your data.** Email us at
-  [biadaghalil@gmail.com](mailto:ghalil@gbict.nl) and we'll respond
+  [ghalil@gbict.nl](mailto:ghalil@gbict.nl) and we'll respond
   within 30 days.
 
 ## Children
