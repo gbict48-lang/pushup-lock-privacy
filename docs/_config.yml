@@ -1,0 +1,15 @@
+# GitHub Pages — Jekyll configuration for the Push Up Lock privacy policy site.
+# `cayman` is the cleanest of the built-in themes for a single doc-style page.
+# If you want to swap, see github.com/pages-themes for alternatives.
+
+title: Push Up Lock
+description: Privacy policy
+theme: jekyll-theme-cayman
+
+# Don't let Jekyll process the iOS project files even though they live in the
+# repo root. `include: [docs]` is implied by the source path; the exclude is a
+# safety net.
+exclude:
+  - "../PushUpLock"
+  - "../PushUpLock.xcodeproj"
+  - "../.github"
